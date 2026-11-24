@@ -10,7 +10,7 @@
 #endif
 
 #ifndef RGB_LED_PIN
-#define RGB_LED_PIN 21
+#define RGB_LED_PIN 48
 #endif
 
 static constexpr int64_t PULSE_HOLD_US = 60000;  // 60 ms pulse stretch

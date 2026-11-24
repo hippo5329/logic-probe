@@ -10,7 +10,7 @@ Probe Tip ──[ 10 kΩ ]──┬──► GPIO 8 (Main Probe Input)
                        └──[ 20 kΩ ]──► GPIO 9 (Switchable Divider GND / Hi-Z Pull-Up)
 
 Probe GND Clip ──────────────────────► ESP32-S3 GND
-Onboard WS2812 RGB LED ──────────────► GPIO 21 (SuperMini/Zero) or GPIO 48 (DevKitC-1)
+Onboard WS2812 RGB LED ──────────────► GPIO 48 (or GPIO 21 on some board revisions)
 ```
 
 ## LED States
@@ -25,7 +25,7 @@ Onboard WS2812 RGB LED ──────────────► GPIO 21 (Su
 ## Build & Flash
 
 ```bash
-# ESP32-S3-Zero / SuperMini (4MB flash, WS2812 on GPIO 21, default)
+# ESP32-S3 SuperMini (4MB flash, WS2812 on GPIO 48, default)
 pio run -t upload
 
 # ESP32-S3-DevKitC-1 (WS2812 on GPIO 48)
