@@ -1,4 +1,4 @@
-# ESP32-S3 Logic Probe
+# Logic Probe
 
 2-resistor, 2-GPIO logic probe for `3.3V` and `5V` digital signals with floating (Hi-Z) and pulse detection.
 
