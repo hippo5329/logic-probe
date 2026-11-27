@@ -40,10 +40,10 @@ static void setLed(ProbeState state) {
       neopixelWrite(RGB_LED_PIN, 0, 0, 64);  // Blue
       break;
     case ProbeState::High:
-      neopixelWrite(RGB_LED_PIN, 64, 0, 0);  // Red
+      neopixelWrite(RGB_LED_PIN, 0, 64, 0);  // Red (GRB-swapped WS2812)
       break;
     case ProbeState::Low:
-      neopixelWrite(RGB_LED_PIN, 0, 64, 0);  // Green
+      neopixelWrite(RGB_LED_PIN, 64, 0, 0);  // Green (GRB-swapped WS2812)
       break;
     case ProbeState::Floating:
       neopixelWrite(RGB_LED_PIN, 12, 12, 12);  // Dim White
